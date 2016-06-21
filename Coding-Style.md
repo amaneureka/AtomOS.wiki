@@ -25,10 +25,29 @@ As much existing AtomOS code as possible should be converted to this style. Make
 ### Naming
 > * **Naming convention should follow CamelCase.**
 > * **Precede Boolean values with meaningful verbs like "is" and "did" if possible and if it fits the usage.**
+>
+>     **_Right_**:
+>     ```
+>     bool IsValid;
+>     ```
+>
+>     **_Wrong_**:
+>     ```
+>     bool Valid;
+>     ```
 
 ### Commenting
 > * **Avoid line-wasting comments**
 > * **Leave space after forward slash.**
-> ```
-> // This is correct way of commenting.
-> //This is not correct way of commenting.
+>
+>     **_Right_**:
+>     ```
+>     // Allocate memory for future heap manager
+>     // Find a suitable hole
+>     ```
+>
+>     **_Wrong_**:
+>     ```
+>     //Allocate memory for future heap manager
+>     //Find a suitable hole
+>     ```
