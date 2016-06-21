@@ -21,3 +21,14 @@ As much existing AtomOS code as possible should be converted to this style. Make
 
 ### Indentation
 > * **Indent with 4 spaces, don't use tabs!**
+
+### Naming
+> * **Naming convention should follow CamelCase.**
+> * **Precede Boolean values with meaningful verbs like "is" and "did" if possible and if it fits the usage.**
+
+### Commenting
+> * **Avoid line-wasting comments**
+> * **Leave space after forward slash.**
+> ```
+> // This is correct way of commenting.
+> //This is not correct way of commenting.
