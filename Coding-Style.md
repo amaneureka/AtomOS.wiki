@@ -35,6 +35,7 @@ As much existing AtomOS code as possible should be converted to this style. Make
 >     ```
 >     bool Valid;
 >     ```
+> * **Prefix Method Parameters with 'a' and non-public non-static class fields with 'm'.**
 
 ### Commenting
 > * **Avoid line-wasting comments**
