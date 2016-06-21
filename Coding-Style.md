@@ -1,4 +1,4 @@
-The article describes general coding style guidelines, which should be used for Atom Kernel code. These guidelines apply exclusively to C# source files.<br>
+The article describes general coding style guidelines, which should be used for Atom code. These guidelines apply exclusively to C# source files.<br>
 As much existing AtomOS code as possible should be converted to this style. Make sure you mark your progress on [Styling Issue](https://github.com/amaneureka/AtomOS/issues/10).
 ### File Structure
 > * **Every AtomOS source code file should include a file header like this:**
@@ -13,6 +13,11 @@ As much existing AtomOS code as possible should be converted to this style. Make
 > */
 > ```
 > You may add yourself to the PROGRAMMERS section of a file if you did a major contribution to it and could take responsibility for the whole file or a part of it.
+>
+> * **Using section of C# file should follow these guidelines**
+>     1. No unused block.
+>     2. Internal namespace should come before external namespaces.
+>     3. Internal namespaces and external namespaces should be separated by a new line.
 
 ### Indentation
 > * **Indent with 4 spaces, don't use tabs!**
