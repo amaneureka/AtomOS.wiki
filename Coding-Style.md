@@ -22,6 +22,33 @@ As much existing AtomOS code as possible should be converted to this style. Make
 ### Indentation
 > * **Indent with 4 spaces, don't use tabs!**
 
+### Braces
+> * **Always put braces ({ and }) on their own lines.**
+> * **One-line control clauses **should not** use braces.**
+>
+>     **_Right_**:
+>     ```
+>     if (condition)
+>        DoSomething();
+>     if (condition)
+>     {
+>        DoSomething();
+>        DoSomethingElse();
+>     }
+>     ```
+>
+>     **_Wrong_**:
+>     ```
+>     if (condition) {
+>        DoSomething();
+>     }
+>     if (condition)
+>     {
+>        // note, one liner clause should not have braces
+>        DoSomething();
+>     }
+>     ```
+
 ### Naming
 > * **Naming convention should follow CamelCase.**
 > * **Precede Boolean values with meaningful verbs like "is" and "did" if possible and if it fits the usage.**
