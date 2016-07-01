@@ -24,7 +24,7 @@ As much existing AtomOS code as possible should be converted to this style. Make
 
 ### Braces
 > * **Always put braces ({ and }) on their own lines.**
-> * **One-line control clauses **should not** use braces.**
+> * **One-line control clauses _should not_ use braces.**
 >
 >     **_Right_**:
 >     ```
