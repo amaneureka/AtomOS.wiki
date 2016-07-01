@@ -64,6 +64,10 @@ As much existing AtomOS code as possible should be converted to this style. Make
 >     ```
 > * **Prefix Method Parameters with 'a' and non-public non-static class fields with 'm'.**
 
+### Spacing
+> * **Space after if/while/do.**
+> * **No spacing after method name of identifier or array modifier.**
+
 ### Commenting
 > * **Avoid line-wasting comments**
 > * **Leave space after forward slash.**
