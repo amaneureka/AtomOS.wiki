@@ -40,7 +40,8 @@ An Attribute which declares a method to emit literal assembly code.
 >   internal static int Test()
 >   {
 >       new Cli(); // clear interrupts
->       new Push { DestinationReg = Register.ESP }; // push ESP register onto the stack
+>       // push ESP register onto the stack
+>       new Push { DestinationReg = Register.ESP };
 >       new Sti(); // store interrupts
 >   }
 >  ```
@@ -57,7 +58,8 @@ An Attribute which declares a method to emit literal assembly code.
 >   internal static int Test()
 >   {
 >       new Cli(); // clear interrupts
->       new Push { DestinationReg = Register.ESP }; // push ESP register onto the stack
+>       // push ESP register onto the stack
+>       new Push { DestinationReg = Register.ESP };
 >       new Sti(); // store interrupts
 >   }
 >  ```
