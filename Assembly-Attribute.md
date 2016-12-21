@@ -85,3 +85,16 @@ An Attribute which declares a method to emit literal assembly code.
 >  - Make sure you clear ```ECX``` register before exiting. (**Read:** _Exceptions_)
 > * **CalliHeader = _true_**
 >  - Return value should be pushed onto the stack.
+
+### Instructions
+> * **DestinationSourceSize**
+>  - _```Mnemonic```_ _```SIZE```_ ```DES```, ```SRC```
+>  - **SIZE** (_bytes_) = {```BYTE (8)```,```WORD (16)```,```DWORD (32 default)```, ```QWORD (64)```}
+>  - **DES/SRC** = {```Register Reference```, ```Memory Reference```} + {```Displacement```, ```Indirect```}
+> * **DestinationSource**
+>  - _```Mnemonic```_ ```DES```, ```SRC```
+> * **DestinationOnly**
+>  - _```Mnemonic```_ ```DES```
+> * **OnlySize**
+>  - _```Mnemonic```_ ```SIZE```
+
