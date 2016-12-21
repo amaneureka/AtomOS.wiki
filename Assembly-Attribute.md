@@ -1,0 +1,85 @@
+An Attribute which declares a method to emit literal assembly code.
+
+### Attribute
+> ```
+> [AttributeUsage(AttributeTargets.Method, AllowMultiple = false)]
+> public class AssemblyAttribute : Attribute>
+> {
+>     public readonly bool CalliHeader;
+>     public AssemblyAttribute(bool requiredCallingHeader = false) { ... }
+> }
+> ```
+> * **CalliHeader**
+>  - Tells Compiler to emit calli assembly stubs.
+>  - Follows ```__stdcall``` calling convention.
+>  - Default Value: _false_
+
+### Usage
+> * **Declaration**
+> ```
+> using Atomixilc.Machine;
+> using Atomixilc.Attributes;
+> using Atomixilc.Machine.x86;
+> ...
+> [Assembly]
+> internal static int Random()
+> {
+>    // Do Something
+> }
+> ```
+> * To Enable ```__stdcall``` calli stubs use ```[Assembly(true)]```.
+> * **Method Body**
+>  - Assembly Methods are directly invoked by the Compiler.
+>  - Directly invocation causes no direct link to non-Assembly stuffs.
+>  - Like It is impossible to refer parameters/fields/functions directly.
+>  - Assembly Instruction can be added by creating an instance of required instruction.
+> * **Example - (CalliHeader = _false_)**
+>  - C# code ```void Test()```
+>  ```
+>   [Assembly]
+>   internal static int Test()
+>   {
+>       new Cli(); // clear interrupts
+>       new Push { DestinationReg = Register.ESP }; // push ESP register onto the stack
+>       new Sti(); // store interrupts
+>   }
+>  ```
+>  - Generated code
+>  ```
+>   cli
+>   push dword ESP
+>   sti
+>  ```
+> * **Example - (CalliHeader = _true_)**
+>  - C# code
+>  ```
+>   [Assembly(true)]
+>   internal static int Test()
+>   {
+>       new Cli(); // clear interrupts
+>       new Push { DestinationReg = Register.ESP }; // push ESP register onto the stack
+>       new Sti(); // store interrupts
+>   }
+>  ```
+>  - Generated code
+>  ```
+>   push dword EBP
+>   mov dword EBP, ESP
+>   cli
+>   push dword ESP
+>   sti
+>   xor dword ECX, ECX
+>   leave
+>   ret 0x0
+>  ```
+
+### Behavior
+> * **Parameters**
+>  - Last Argument: ```[EBP + 0x8]```
+>  - Second Last Argument: ```[EBP + 0x8 + sizeof(Last Argument)]```
+>  - _And so on_
+> * **CalliHeader = _false_**
+>  - Return value should be saved in ```EAX``` register.
+>  - Make sure you clear ```ECX``` register before exiting. (**Read:** _Exceptions_)
+> * **CalliHeader = _true_**
+>  - Return value should be pushed onto the stack.
