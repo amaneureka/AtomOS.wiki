@@ -2,6 +2,27 @@
 > * **To Emit Assembly Stubs in Method**
 >  - _[Read Here](https://github.com/amaneureka/AtomOS/wiki/Assembly-Attribute)_
 
+### Label Attribute
+>```
+> [AttributeUsage(AttributeTargets.Method, AllowMultiple = false)]
+> public class LabelAttribute : Attribute
+> {
+>     public readonly string RefLabel;
+>     public LabelAttribute(string label) { ... }
+> }
+>```
+> * **Assign an identifier to the Method function**
+>  - It does not change symbol name.
+>  - Resolved internally by Compiler.
+> * **Usage**
+>  ```
+>  [Label("Hello")]
+>  internal static void Test() { ... }
+>
+>  // somewhere in assembly stub
+>  new Call { DestinationRef = "Hello", IsLabel = true };
+>  ```
+
 ### Plug Attribute
 >```
 > [AttributeUsage(AttributeTargets.Method, AllowMultiple = false)]
