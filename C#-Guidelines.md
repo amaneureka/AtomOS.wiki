@@ -4,8 +4,8 @@
 >  - ```try``` and ```catch```
 > * **Implementation**
 >  - ```ECX``` register stores pointer to exception object.
->  - Value of ECX is tested after calling a function. if _**NOT NULL**_ exception is passed.
->  - Thus ECX should be cleared to Zero if exception is not expected.
+>  - Value of ```ECX``` is tested after calling a function. if _**NOT NULL**_ exception is passed.
+>  - Thus ```ECX``` should be cleared to Zero if exception is not expected.
 
 ### DllImport
 > * **For loading and linking binaries at Runtime**
