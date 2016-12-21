@@ -100,7 +100,7 @@ An Attribute which declares a method to emit literal assembly code.
 
 ### Example
 > * **Return Sum of Two Numbers**
->  ```
+>```
 >   [Assembly(true)]
 >   internal static int Sum(int A, int B)
 >   {
@@ -124,4 +124,4 @@ An Attribute which declares a method to emit literal assembly code.
 >       new Add { DestinationReg = Register.EAX, SourceReg = Register.EBX };
 >       new Push { DestinationReg = Register.EAX };
 >   }
->  ```
+>```
