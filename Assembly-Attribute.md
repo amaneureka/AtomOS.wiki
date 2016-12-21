@@ -78,7 +78,7 @@ An Attribute which declares a method to emit literal assembly code.
 ### Behavior
 > * **CalliHeader = _false_**
 >  - Return value should be saved in ```EAX``` register.
->  - Make sure you clear ```ECX``` register before exiting. (**Read:** _Exceptions_)
+>  - Make sure you clear ```ECX``` register before exiting. (**Read:** _[Exceptions](https://github.com/amaneureka/AtomOS/wiki/C%23-Guidelines#exceptions)_)
 >  - Last Argument: ```[EBP + 0x8]```
 >  - Second Last Argument: ```[EBP + 0x8 + sizeof(Last Argument)]``` _and so on_
 > * **CalliHeader = _true_**
