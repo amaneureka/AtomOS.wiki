@@ -26,6 +26,8 @@ Great to see that you are interested in compiling Atom OS!
 > * **Sit back and relax!**
 
 ### Building Kernel (Est. 10 sec)
+> * **Packages**
+>    - nasm, genisoimage
 > * **```cd $root/src/Build ```**
 > * **Execute ```Build.cmd```**
 > * **Kernel Bootable CD-Rom Image: Output/AtomOS-Alfa.iso**
