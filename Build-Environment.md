@@ -1,15 +1,17 @@
 Great to see that you are interested in compiling Atom OS!
 
 ### System Requirements
-> * **5GB Free DiskSpace**
-> * **Internet (High Speed)**
+> * **5 GB Free DiskSpace**
+> * **Internet Connection**
 > * **Windows 7 or later / Ubuntu**
 
 ### Build Platform
 > * **Windows**
 >    - Cygwin - https://www.cygwin.com/
+>    - Visual Studio 2015 (Recommended)
 > * **Linux (Ubuntu)**
 >    - sudo apt-get install build-essential texinfo flex bison
+>    - MonoDevelop - http://www.monodevelop.com/
 
 ### Building Toolchain ```i386-atomos``` (Est. 1hr)
 > * **Download Atom OS Source Code**
@@ -18,7 +20,9 @@ Great to see that you are interested in compiling Atom OS!
 >    - libgmp-devel, libmpc-devel, libmpfr-devel
 >    - wget, patch
 > * **```cd $root/src/Build ```**
-> * **Execute ```Setup.sh -- install```**
+> * **Execute ```Setup.sh --setup```**
+>    - Estimated Build time: 1hr
+>    - Download Size: 216 MB
 > * **Sit back and relax!**
 
 ### Building Kernel (Est. 10 sec)
