@@ -76,15 +76,15 @@ An Attribute which declares a method to emit literal assembly code.
 >  ```
 
 ### Behavior
-> * **Parameters**
->  - Last Argument: ```[EBP + 0x8]```
->  - Second Last Argument: ```[EBP + 0x8 + sizeof(Last Argument)]```
->  - _And so on_
 > * **CalliHeader = _false_**
 >  - Return value should be saved in ```EAX``` register.
 >  - Make sure you clear ```ECX``` register before exiting. (**Read:** _Exceptions_)
+>  - Last Argument: ```[EBP + 0x8]```
+>  - Second Last Argument: ```[EBP + 0x8 + sizeof(Last Argument)]``` _and so on_
 > * **CalliHeader = _true_**
 >  - Return value should be pushed onto the stack.
+>  - Last Argument: ```[ESP + 0x4]``` (ESP: _Initial Stack Position_)
+>  - Second Last Argument: ```[ESP + 0x4 + sizeof(Last Argument)]``` _and so on_
 
 ### Instructions
 > * **DestinationSourceSize**
@@ -98,3 +98,30 @@ An Attribute which declares a method to emit literal assembly code.
 > * **OnlySize**
 >  - _```Mnemonic```_ ```SIZE```
 
+### Example
+> * **Return Sum of Two Numbers**
+>  ```
+>   [Assembly(true)]
+>   internal static int Sum(int A, int B)
+>   {
+>       // mov eax, [ebp+0x8] ; mov eax, B
+>       new Mov
+>       {
+>           DestinationReg = Register.EAX,
+>           SourceReg = Register.EBP,
+>           SourceDisplacement = 0x8,
+>           SourceIndirect = true
+>       };
+>       // mov ebx, [ebp+0xc] ; mov ebx, A
+>       new Mov
+>       {
+>           DestinationReg = Register.EBX,
+>           SourceReg = Register.EBP,
+>           SourceDisplacement = 0xC,
+>           SourceIndirect = true
+>       };
+>       // add eax, ebx
+>       new Add { DestinationReg = Register.EAX, SourceReg = Register.EBX };
+>       new Push { DestinationReg = Register.EAX };
+>   }
+>  ```
