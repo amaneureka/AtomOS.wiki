@@ -29,5 +29,6 @@ Great to see that you are interested in compiling Atom OS!
 > * **Packages**
 >    - nasm, genisoimage
 > * **```cd $root/src/Build ```**
+> * **Build ```Atomix.Kernel_H``` and ```Atomixilc``` Projects**
 > * **Execute ```Build.cmd```**
 > * **Kernel Bootable CD-Rom Image: Output/AtomOS-Alfa.iso**
