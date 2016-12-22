@@ -2,6 +2,18 @@
 > * **To Emit Assembly Stubs in Method**
 >  - _[Read Here](https://github.com/amaneureka/AtomOS/wiki/Assembly-Attribute)_
 
+### NoException Attribute
+>```
+> [AttributeUsage(AttributeTargets.Method, AllowMultiple = false)]
+> public class NoExceptionAttribute : Attribute
+> {
+>     public NoExceptionAttribute() { ... }
+> }
+>```
+> It forces compiler to disable Exception check
+>  - After calling a function, Compiler checks if ```ECX``` is **NULL** or not. NoException Attribute disables this feature
+>  - It is useful for non-Atomixilc build code. like C-Library and other stuffs.
+
 ### Label Attribute
 >```
 > [AttributeUsage(AttributeTargets.Method, AllowMultiple = false)]
