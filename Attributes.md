@@ -4,7 +4,7 @@
 
 ### NoException Attribute
 >```
-> [AttributeUsage(AttributeTargets.Method, AllowMultiple = false)]
+> [AttributeUsage(AttributeTargets.Method, AllowMultiple = false, Inherited = false)]
 > public class NoExceptionAttribute : Attribute
 > {
 >     public NoExceptionAttribute() { ... }
