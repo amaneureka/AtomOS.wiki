@@ -17,7 +17,7 @@ Great to see that you are interested in compiling Atom OS!
 > * **Download Atom OS Source Code**
 > * **Make sure you have a working C compiler and following packages are installed**
 >    - gcc-g++, perl, make, texinfo, flex, bison
->    - libgmp-devel, libmpc-devel, libmpfr-devel
+>    - libgmp-devel, libmpc-devel, libmpfr-devel, zlib-devel
 >    - wget, patch
 > * **```cd $root/src/Build ```**
 > * **Execute ```Setup.sh --setup```**
