@@ -13,6 +13,7 @@
 > It forces compiler to disable Exception check
 >  - After calling a function, Compiler checks if ```ECX``` is **NULL** or not. NoException Attribute disables this feature
 >  - It is useful for non-Atomixilc build code. like C-Library and other stuffs.
+>  - It is recommended to Add **NoException** Attribute where ever **Assembly(false)** is used.
 
 ### Label Attribute
 >```
