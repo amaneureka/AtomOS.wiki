@@ -79,12 +79,14 @@ An Attribute which declares a method to emit literal assembly code.
 > * **CalliHeader = _false_**
 >  - Return value should be saved in ```EAX``` register.
 >  - Make sure you clear ```ECX``` register before exiting. (**Read:** _[Exceptions](https://github.com/amaneureka/AtomOS/wiki/C%23-Guidelines#exceptions)_)
->  - Last Argument: ```[EBP + 0x8]```
->  - Second Last Argument: ```[EBP + 0x8 + sizeof(Last Argument)]``` _and so on_
-> * **CalliHeader = _true_**
->  - Return value should be pushed onto the stack.
+>  - You can use NoException Attribute if does not want to clear ```ECX``` register.
 >  - Last Argument: ```[ESP + 0x4]``` (ESP: _Initial Stack Position_)
 >  - Second Last Argument: ```[ESP + 0x4 + sizeof(Last Argument)]``` _and so on_
+> * **CalliHeader = _true_**
+>  - Return value should be pushed onto the stack.
+>  - Last Argument: ```[EBP + 0x8]```
+>  - Second Last Argument: ```[EBP + 0x8 + sizeof(Last Argument)]``` _and so on_
+
 
 ### Instructions
 > * **DestinationSourceSize**
