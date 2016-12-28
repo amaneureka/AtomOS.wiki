@@ -25,6 +25,14 @@ Great to see that you are interested in compiling Atom OS!
 >    - Download Size: 216 MB
 > * **Sit back and relax!**
 
+### Building Libraries (Est. 30 mins)
+> * **```cd $root/libs ```**
+> * **Execute ```Build-zlib.sh```**
+> * **Execute ```Build-pixman.sh```**
+> * **Execute ```Build-libpng.sh```**
+> * **Execute ```Build-freetype.sh```**
+> * **Execute ```Build-cairo.sh```**
+
 ### Building Kernel (Est. 10 sec)
 > * **Packages**
 >    - nasm, genisoimage
