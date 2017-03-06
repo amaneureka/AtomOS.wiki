@@ -1,1 +1,1 @@
-Welcome to the AtomOS wiki!
+Welcome to Atom OS Wiki! I'll try to update this wiki with all the features and implementation design of Compiler/OS. If you come across any missing information then report it [here](https://github.com/amaneureka/AtomOS/issues/19).
