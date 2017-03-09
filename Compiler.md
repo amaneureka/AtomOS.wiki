@@ -2,6 +2,7 @@ Atom Compiler works on top of other available C# compiler like [.NET](https://ms
 
 ![Compiler Diagram](http://i.imgur.com/ODYT6MC.png)
 
+
 ### How to Invoke Atomix Compiler?
 You need to build [Atomixilc](https://github.com/amaneureka/AtomOS/tree/master/src/Compiler/Atomixilc) project first. After this compiler's executable binary will be available in [/Bin](https://github.com/amaneureka/AtomOS/tree/master/src/Build) directory.
 > **Command Line**
