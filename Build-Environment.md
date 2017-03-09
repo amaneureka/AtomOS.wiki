@@ -38,5 +38,6 @@ Great to see that you are interested in compiling Atom OS!
 >    - nasm, genisoimage
 > * **```cd $root/src/Build ```**
 > * **Build ```Atomix.Kernel_H``` and ```Atomixilc``` Projects**
+>    - ```xbuild /p:Configuration=Release ./src/Atomix.sln```
 > * **Execute ```Build.cmd``` or ```Build.sh --mono```**
 > * **Kernel Bootable CD-Rom Image: Output/AtomOS-Alfa.iso**
