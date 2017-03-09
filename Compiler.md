@@ -2,7 +2,7 @@ Atom Compiler works on top of other available C# compiler like [.NET](https://ms
 
 ![Compiler Diagram](http://i.imgur.com/ODYT6MC.png)
 
-The custom compiler built by the AtomOS team handles a small subset of the C#/IL functionality and the rest of the functions are plugged. That means, that they are implemented using that subset of the library that works with the compiler, and the original function calls are then replaced with the plugs.
+Atom compiler handles a small subset of the C#/IL functionality and the rest of the functions are plugged. That means, that they are implemented using that subset of the library that works with the compiler, and the original function calls are then replaced with the plugs.
 
 The original .NET framework is not available, only the plugged subset of the framework.
 
