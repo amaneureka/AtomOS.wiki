@@ -5,11 +5,9 @@ As much existing AtomOS code as possible should be converted to this style. Make
 > ```
 > /*
 > * PROJECT:          Atomix Development
-> * LICENSE:          Copyright (C) Atomix Development, Inc - All Rights Reserved
-> *                   Unauthorized copying of this file, via any medium is
-> *                   strictly prohibited Proprietary and confidential.
-> * PURPOSE:          ---
-> * PROGRAMMERS:      Aman Priyadarshi (aman.eureka@gmail.com)
+> * LICENSE:          BSD 3-Clause (LICENSE.md)
+> * PURPOSE:          File Description
+> * PROGRAMMERS:      Your Name (Your Email ID)
 > */
 > ```
 > You may add yourself to the PROGRAMMERS section of a file if you did a major contribution to it and could take responsibility for the whole file or a part of it.
@@ -20,7 +18,8 @@ As much existing AtomOS code as possible should be converted to this style. Make
 >     3. Internal namespaces and external namespaces should be separated by a new line.
 
 ### Indentation
-> * **Indent with 4 spaces, don't use tabs!**
+> * **Indent with tabs, don't use spaces!**
+> * Editor Configuration [File](https://github.com/amaneureka/AtomOS/blob/master/.editorconfig)
 
 ### Braces
 > * **Always put braces ({ and }) on their own lines.**
