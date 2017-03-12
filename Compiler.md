@@ -63,3 +63,48 @@ You need to build [Atomixilc](https://github.com/amaneureka/AtomOS/tree/master/s
 >    - **Length**: Number of elements in the array.
 >    - **Size**: Storage size of type (array element).
 >    - **Object Buffer**: Used for storing array elements.
+
+### Virtual Table
+>    - Resolved at runtime by [VTable.cs](https://github.com/amaneureka/AtomOS/blob/master/src/Compiler/Atomixilc/Lib/VTable.cs)
+>    - Table construction
+>        - [Compiler.cs](https://github.com/amaneureka/AtomOS/blob/master/src/Compiler/Atomixilc/Compiler.cs) function: ```FlushVTables```.
+>```
+>	/* VTables are implemented based on the idea of lookup tables
+>    * Structure:
+>    *      |next_block_offset|             : points to next block offset
+>    *      |method_uid|                    : MethodBase UID
+>    *          |method_address||type_id|   : MethodInfo Address and DeclaringType ID
+>    *          |method_address||type_id|
+>    *          |method_address||type_id|
+>    *          |"0"|                       : End of this block
+>    *      |next_block_offset|
+>    *      |method_uid|
+>    *          |method_address||type_id|
+>    *          |method_address||type_id|
+>    *          |method_address||type_id|
+>    *          |"0"|
+>    *      |"0"|                           : End of VTable
+>    */
+>```
+
+### Delegates
+>    - [Compiler.cs](https://github.com/amaneureka/AtomOS/blob/master/src/Compiler/Atomixilc/Compiler.cs) function: ```ProcessDelegate```.
+>    - **```ctor```**:
+>```
+>   /* method signature: void .ctor(memory, System.Object, IntPtr)
+>    * memory points to just allocated memory for this delegate, so we can use it to store info
+>    * 0xC byte size metadata -- added by compiler
+>    * [memory + 0xC] := IntPtr
+>    * [memory + 0x10] := System.Object
+>    */
+>```
+>
+>    - **```Invoke```**:
+>```
+>   /* method signature : void Invoke(memory, params ...)
+>    * check if System.Object [memory + 0x10] is null or not
+>    * if null, simply call Intptr [memory + 0xC] after pushing params on to the stack
+>    * if not null, first push System.Object [memory + 0x10]
+>    *    then push push params and then call Intptr [memory + 0xC]
+>    */
+>```
