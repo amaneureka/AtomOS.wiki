@@ -11,7 +11,7 @@ Great to see that you are interested in compiling Atom OS!
 >    - Visual Studio 2015 (Recommended)
 > * **Linux (Ubuntu)**
 >    - sudo apt-get install build-essential texinfo flex bison
->    - MonoDevelop - http://www.monodevelop.com/
+>    - MonoDevelop (version ```4.8.0```) - http://www.monodevelop.com/
 
 ### Building Toolchain ```i386-atomos``` (Est. 1hr)
 > * **Download Atom OS Source Code**
