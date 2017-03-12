@@ -92,7 +92,7 @@ You need to build [Atomixilc](https://github.com/amaneureka/AtomOS/tree/master/s
 >    - **```ctor```**:
 >```
 >   /* method signature: void .ctor(memory, System.Object, IntPtr)
->    * memory points to just allocated memory for this delegate, so we can use it to store info
+>    * memory points to just allocated memory for this delegate
 >    * 0xC byte size metadata -- added by compiler
 >    * [memory + 0xC] := IntPtr
 >    * [memory + 0x10] := System.Object
